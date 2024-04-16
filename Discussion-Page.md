@@ -13,4 +13,7 @@ Natalie
 PR for mesh export and some new things in FEDDLib. Will lead to preprocessing for meshes to, for example, guarantee consistent surface normal direction and element orientation. This is useful to avoid errors in applying surface boundary conditions 
 
 ### 15.04. 
-Pulled Nonlinear Laplace example problem into Develop branch
+Pulled Nonlinear Laplace Assembly example problem into Develop branch
+
+### 16.04. 
+Pulled Generalized Newtonian Assembly example problem into Develop branch
