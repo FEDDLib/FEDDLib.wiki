@@ -17,3 +17,6 @@ Pulled Nonlinear Laplace Assembly example problem into Develop branch
 
 ### 16.04. 
 Pulled Generalized Newtonian Assembly example problem into Develop branch
+
+### 19.04 
+Pulled Mesh orientation features #43 into Develop branch - new function to ensure that computation of normals always delivers outward normals
