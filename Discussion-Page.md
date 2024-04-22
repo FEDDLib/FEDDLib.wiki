@@ -21,9 +21,9 @@ Pulled Generalized Newtonian Assembly example problem into Develop branch
 ### 19.04 
 Pulled Mesh orientation features #43 into Develop branch - new function to ensure that computation of normals always delivers outward normals
 
-## 25.04 - FEDDLib Meeting
+### 25.04 - FEDDLib Meeting
 * Formatieren: Nach ECCOMAS
 * Skalierbarkeitstest: In example Ordner mit Dateien
 * Nach ECCOMAS: Für August bestimmen wann wir eine FEDDLib Woche machen, da Epetra bald deprecated ist!!!
 * Normalen Berechnung und Add to each AssembledFE Element the corresponding FiniteElement e.g. in order to access directly normal instead of again computing it
-* Nach ECCOMAS:
+* Nach ECCOMAS: Restart 
