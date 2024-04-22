@@ -27,3 +27,5 @@ Pulled Mesh orientation features #43 into Develop branch - new function to ensur
 * Nach ECCOMAS: Für August bestimmen wann wir eine FEDDLib Woche machen, da Epetra bald deprecated ist!!!
 * Normalen Berechnung und Add to each AssembledFE Element the corresponding FiniteElement e.g. in order to access directly normal instead of again computing it
 * Nach ECCOMAS: Restart 
+
+## May 2024
