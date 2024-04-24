@@ -27,5 +27,13 @@ Pulled Mesh orientation features #43 into Develop branch - new function to ensur
 * Nach ECCOMAS: Für August bestimmen wann wir eine FEDDLib Woche machen, da Epetra bald deprecated ist!!!
 * Normalen Berechnung und Add to each AssembledFE Element the corresponding FiniteElement e.g. in order to access directly normal instead of again computing it
 * Nach ECCOMAS: Restart 
+* Structure for calling FixedPoint ! in the specific problem cases e.g. NavierStokesAssFE:
+   if (type=="Rhs") {
+
+   		this->system_->addBlock(ANW,0,0);
+
+        this->feFactory_->assemblyNavierStokes(this->dim_, this->getDomain(0)->getFEType(), this->getDomain(1)->getFEType(), 2, this->dim_,1,u_rep_,p_rep_,this->system_, this->residualVec_,this->coeff_,this->parameterList_, true, "FixedPoint",  true);        
+...
+In the old implementation we call "Jacobian" such that we do not call AssemblyFixedPoint 
 
 ## May 2024
