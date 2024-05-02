@@ -10,7 +10,8 @@ Currently: **trilinos-release-15-1-branch**
 ## Fritz
 
 Example: Do-configure for Trilinos trilinos-release-15-1-branch
-#!/bin/bash                                                                                                                                                                                                
+
+!/bin/bash                                                                                                                                                                                                
 
 TYPE=RELEASE
 
@@ -19,12 +20,6 @@ INSTALL_DIR=/home/hpc/k105be/k105be12/Installation/Trilinos_UpToDate/build/  #Bu
 
 UMFPACK=/home/hpc/k105be/k105be12/Installation/TPL/UMFPACK/install/
 
-
-
-#HDF5=/opt/gnu/hdf5-1.8.19/
-#BOOST
-#    -D Amesos_ENABLE_MUMPS:BOOL=ON \
-#BOOST=/home/lea/Software/TPL/boost_1_79_0/
 rm -rf CMake*
 
 cmake \
