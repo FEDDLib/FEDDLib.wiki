@@ -9,7 +9,7 @@ Currently: **trilinos-release-15-1-branch**
 
 ## Fritz
 
-Example: Do-configure for Trilinos trilinos-release-15-1-branch
+### Example: Do-configure for Trilinos trilinos-release-15-1-branch
 
 !/bin/bash                                                                                                                                                                                                
 
@@ -98,6 +98,40 @@ cmake \
     -D Trilinos_ENABLE_CONFIGURE_TIMING=ON \
     -D Trilinos_ENABLE_PACKAGE_CONFIGURE_TIMING=ON \
 $BASE_DIR
+
+### Example Do-configure for FEDDLib
+
+!/bin/bash
+
+BUILD_TYPE=RELEASE
+
+
+
+TRILINOS_DIR=/home/hpc/k105be/k105be12/Installation/Trilinos_UpToDate
+SOURCE_DIR=/home/hpc/k105be/k105be12/Storage_Folder_FEDDLib/FEDDLib_UpToDate/FEDDLib
+INSTALL_DIR=/home/hpc/k105be/k105be12/Micro_Macro_BloodFlow/FEDDLib_UpToDate/build
+
+
+rm -rf CMake*
+cmake \
+-D CMAKE_BUILD_TYPE:STRING=${BUILD_TYPE} \
+-D CMAKE_C_COMPILER=mpiicc \
+-D CMAKE_CXX_COMPILER=mpiicpc \
+-D CMAKE_Fortran_COMPILER=mpiifort \
+-D CMAKE_INSTALL_PREFIX:STRING=$INSTALL_DIR \
+-D CMAKE_C_FLAGS:STRING="-D HAVE_EXPLICIT_INSTANTIATION -D FROSCH_Epetra64 -D WeUseTpetra -Wno-deprecated -Wno-sign-compare -Wno-unused-variable -D NEW_PARMETIS -D NEW_METIS -fpermissive -D -diag-disable=10441 -03 -D FROSCH_TIMER_DETAILS=2 -D HAVE_XPETRA_EPETRA -D FROSCH_COARSEOPERATOR_DETAIL_TIMERS" \
+-D CMAKE_CXX_FLAGS:STRING="-D HAVE_EXPLICIT_INSTANTIATION -D FROSCH_Epetra64 -D WeUseTpetra -Wno-deprecated -Wno-sign-compare -Wno-unused-variable -D NEW_PARMETIS -D NEW_METIS -fpermissive -D -diag-disable=10441 -O3 -D FROSCH_TIMER_DETAILS=2 -D HAVE_XPETRA_EPETRA -D FROSCH_COARSEOPERATOR_DETAIL_TIMERS" \
+-D CMAKE_CXX_STANDARD:STRING=14 \
+-D MPI_EXEC_MAX_NUMPROCS:STRING=8 \
+-D CMAKE_VERBOSE_MAKEFILE:BOOL=OFF \
+-D FEDDlib_ENABLE_ALL_PACKAGES:BOOL=ON \
+-D FEDDlib_ENABLE_TESTS:BOOL=ON \
+-D TPL_FIND_SHARED_LIBS:BOOL=OFF \
+-D TPL_ENABLE_MPI:BOOL=ON \
+-D TPL_ENABLE_Trilinos:BOOL=ON \
+-D Trilinos_INCLUDE_DIRS:PATH=$TRILINOS_DIR/include \
+-D Trilinos_LIBRARY_DIRS:PATH=$TRILINOS_DIR/lib64 \
+${SOURCE_DIR}
 
 
 Needed: Spack-script 
