@@ -4,7 +4,7 @@ Just some notes on changes in installation and configuration details for buildin
 
 @IMPORTANT
 We concluded that we will always stay on the newest release branch of Trilinos and update when new release is added 
-Currently: **trilinos-release-15-1-branch**
+Currently (June 2024): **trilinos-release-15-1-branch**
 
 ## Local
 
