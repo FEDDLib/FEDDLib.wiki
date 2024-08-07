@@ -6,9 +6,9 @@ Just some notes on changes in installation and configuration details for buildin
 We concluded that we will always stay on the newest release branch of Trilinos and update when new release is added 
 Currently (June 2024): **trilinos-release-15-1-branch**
 
-## Local
+# Local
 
-## Fritz
+# Fritz
 
 ### Example: Do-configure for Trilinos trilinos-release-15-1-branch
 
@@ -137,4 +137,4 @@ ${SOURCE_DIR}
 
 Needed: Spack-script 
 
-## Amandus
+# Amandus
